@@ -72,13 +72,13 @@
   <img align="right" width="200" src="assets/euler-light.svg" alt="14 of the first 100 Project Euler problems solved">
 </picture>
 
-**Problem of the day, 8 December 2026**
+**Problem of the day, 9 December 2026**
 
-### [Problem 6: Sum Square Difference](https://projecteuler.net/problem=6)
+### [Problem 7: 10 001st Prime](https://projecteuler.net/problem=7)
 
 I'm working through [Project Euler](https://projecteuler.net/) one problem a day. 14 of the first 100 solved so far, spiralling out from 1 on the right; today's is the red square.
 
-[Read today's problem on Project Euler →](https://projecteuler.net/problem=6)
+[Read today's problem on Project Euler →](https://projecteuler.net/problem=7)
 <br clear="right">
 <!-- euler:end -->
 
