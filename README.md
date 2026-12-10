@@ -19,7 +19,7 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://roomy.krezio.xyz"><img src="assets/roomy.webp" alt="Roomy" width="100%"></a>
-      <br><b><a href="https://roomy.krezio.xyz">Roomy</a></b> · <sub>C# · 40k+ downloads · 1k+ stars</sub>
+      <br><b><a href="https://roomy.krezio.xyz">Roomy</a></b> · <sub>C# · 50k+ downloads · 1k+ stars</sub>
       <br>A free disk cleaner for Windows. It shows what's filling your drive in plain English and clears the safe stuff in one click.
       <br><sub><a href="https://roomy.krezio.xyz">roomy.krezio.xyz</a> · <a href="https://github.com/krezio/roomy">code</a></sub>
     </td>
