@@ -72,13 +72,13 @@
   <img align="right" width="200" src="assets/euler-light.svg" alt="14 of the first 100 Project Euler problems solved">
 </picture>
 
-**Problem of the day, 11 December 2026**
+**Problem of the day, 12 December 2026**
 
-### [Problem 9: Special Pythagorean Triplet](https://projecteuler.net/problem=9)
+### [Problem 10: Summation of Primes](https://projecteuler.net/problem=10)
 
 I'm working through [Project Euler](https://projecteuler.net/) one problem a day. 14 of the first 100 solved so far, spiralling out from 1 on the right; today's is the red square.
 
-[Read today's problem on Project Euler →](https://projecteuler.net/problem=9)
+[Read today's problem on Project Euler →](https://projecteuler.net/problem=10)
 <br clear="right">
 <!-- euler:end -->
 
