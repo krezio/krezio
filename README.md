@@ -72,13 +72,13 @@
   <img align="right" width="200" src="assets/euler-light.svg" alt="14 of the first 100 Project Euler problems solved">
 </picture>
 
-**Problem of the day, 19 December 2026**
+**Problem of the day, 20 December 2026**
 
-### [Problem 3: Largest Prime Factor](https://projecteuler.net/problem=3)
+### [Problem 4: Largest Palindrome Product](https://projecteuler.net/problem=4)
 
 I'm working through [Project Euler](https://projecteuler.net/) one problem a day. 14 of the first 100 solved so far, spiralling out from 1 on the right; today's is the red square.
 
-[Read today's problem on Project Euler →](https://projecteuler.net/problem=3)
+[Read today's problem on Project Euler →](https://projecteuler.net/problem=4)
 <br clear="right">
 <!-- euler:end -->
 
