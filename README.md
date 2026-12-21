@@ -19,13 +19,13 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://roomy.krezio.xyz"><img src="assets/roomy.webp" alt="Roomy" width="100%"></a>
-      <br><b><a href="https://roomy.krezio.xyz">Roomy</a></b> · <sub>C# · 90k+ downloads · 1k+ stars</sub>
+      <br><b><a href="https://roomy.krezio.xyz">Roomy</a></b> · <sub>C# · 90k+ downloads · 2k+ stars</sub>
       <br>A free disk cleaner for Windows. It shows what's filling your drive in plain English and clears the safe stuff in one click.
       <br><sub><a href="https://roomy.krezio.xyz">roomy.krezio.xyz</a> · <a href="https://github.com/krezio/roomy">code</a></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://framecalm.krezio.xyz"><img src="assets/framecalm.webp" alt="Framecalm" width="100%"></a>
-      <br><b><a href="https://framecalm.krezio.xyz">Framecalm</a></b> · <sub>C# · 900+ downloads · open source</sub>
+      <br><b><a href="https://framecalm.krezio.xyz">Framecalm</a></b> · <sub>C# · 1.5k+ downloads · open source</sub>
       <br>A free Windows optimizer for games. One click builds a plan for your PC from 87 tweaks, each explained and each undoable.
       <br><sub><a href="https://framecalm.krezio.xyz">framecalm.krezio.xyz</a> · <a href="https://github.com/krezio/framecalm">code</a></sub>
     </td>
